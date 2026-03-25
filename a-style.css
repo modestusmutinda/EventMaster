@@ -1,0 +1,173 @@
+/* =================================
+   ADMIN DASHBOARD STYLES
+================================= */
+
+/* Page Layout */
+
+.admin-container{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+}
+
+.admin-container h1{
+font-size:28px;
+margin-bottom:25px;
+}
+
+.admin-container h2{
+margin-top:40px;
+margin-bottom:15px;
+color:#2c3e50;
+}
+
+/* =================================
+   EVENT FORM
+================================= */
+
+.event-form{
+display:grid;
+gap:12px;
+max-width:500px;
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+
+.event-form input,
+.event-form textarea{
+padding:10px;
+border:1px solid #e2e8f0;
+border-radius:6px;
+font-size:14px;
+width:100%;
+}
+
+.event-form textarea{
+resize:vertical;
+height:80px;
+}
+
+.event-form input:focus,
+.event-form textarea:focus{
+outline:none;
+border-color:#24a1c1;
+}
+
+/* Submit Button */
+
+.event-form button{
+background:#24a1c1;
+color:white;
+border:none;
+padding:12px;
+border-radius:6px;
+cursor:pointer;
+font-weight:600;
+}
+
+.event-form button:hover{
+background:#1c8da9;
+}
+
+/* =================================
+   EVENTS TABLE
+================================= */
+
+.admin-table{
+width:100%;
+border-collapse:collapse;
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+
+.admin-table th{
+background:#2c3e50;
+color:white;
+text-align:left;
+padding:12px;
+}
+
+.admin-table td{
+padding:12px;
+border-bottom:1px solid #f1f5f9;
+}
+
+.admin-table tr:hover{
+background:#f8fafc;
+}
+
+/* =================================
+   ACTION BUTTONS
+================================= */
+
+.delete-btn{
+background:#e74c3c;
+color:white;
+padding:6px 12px;
+border-radius:5px;
+text-decoration:none;
+font-size:13px;
+}
+
+.delete-btn:hover{
+background:#c0392b;
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media(max-width:768px){
+
+.admin-container{
+padding:30px 15px;
+}
+
+.event-form{
+max-width:100%;
+}
+
+.admin-table{
+font-size:14px;
+}
+
+}
+
+.success-msg{
+background:#d1fae5;
+color:#065f46;
+padding:10px;
+border-radius:6px;
+margin-bottom:20px;
+font-size:14px;
+}
+
+.edit-btn{
+background:#3498db;
+color:white;
+padding:6px 12px;
+border-radius:5px;
+text-decoration:none;
+margin-right:5px;
+}
+
+.edit-btn:hover{
+background:#2980b9;
+}
+
+.view-btn{
+background:#2ecc71;
+color:white;
+padding:6px 12px;
+border-radius:5px;
+text-decoration:none;
+margin-right:5px;
+}
+
+.view-btn:hover{
+background:#27ae60;
+}
